@@ -1,0 +1,12 @@
+my-rules 技能安装说明（2026-12-15 备份）
+
+用法：把 my-rules 整个文件夹放进 AI 的 skills 目录，然后新开会话，输入 /my-rules 加载。
+
+常见位置（Windows）：
+- DeepSeek Harness：C:\Users\你的用户名\.agents\skills\
+- OpenCode：C:\Users\你的用户名\.config\opencode\skills\
+
+放好后目录结构应是：
+  ...\skills\my-rules\SKILL.md
+
+新版变化：一开始的提问，能一次问清就一次问完，不再一问一答。
